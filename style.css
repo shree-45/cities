@@ -1,0 +1,879 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body{
+  width: 100%;
+  overflow-x: hidden;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f9ff;
+  color: #1f2937;
+}
+
+/* ================= HERO ================= */
+.hero {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;   
+  gap: 60px;
+  width: 100%;
+}
+.hero-left { flex: 1; 
+}
+
+.hero-right {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.hero-left,
+.hero-right {
+  min-width: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.hero-badge {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: 46px;
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.hero h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #555;
+}
+
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+  padding: 14px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+
+.stat {
+  background: #fff;
+  padding: 22px 16px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 96px;
+}
+
+.stat strong {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+
+.stat strong {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+
+
+
+.hero-image {
+  width: 420px;
+  max-width: 100%;
+  height: auto;        /* RECTANGULAR */
+  object-fit: contain;
+  border-radius: 0;
+  box-shadow:none;
+  background: transparent;
+
+}
+
+/* ================= CONTACT SECTION ================= */
+.courses {
+  background: #d0dcec;
+  padding: 90px 20px;
+}
+
+.courses h2 {
+  text-align: center;
+  font-size: 34px;
+}
+
+.contact-subtitle {
+  text-align: center;
+  color: #555;
+  margin: 10px 0 50px;
+}
+
+/* GRID */
+.course-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* CARD BASE */
+.course-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* CONTACT FORM */
+.contact-card h3,
+.address-card h3 {
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #dbe2ea;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  height: 130px;
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ADDRESS CARD */
+.address-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.address-info p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+
+.why-kolkata {
+  background: #ffffff;
+  padding: 90px 20px;
+}
+
+.why-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.why-left {
+  flex: 1;
+}
+
+.why-left h2 {
+  font-size: 34px;
+  margin-bottom: 14px;
+}
+
+.why-intro {
+  color: #555;
+  margin-bottom: 30px;
+  max-width: 520px;
+}
+
+.why-points {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.why-point h4 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.why-point p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* IMAGE */
+.why-right img {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ================= STEP BY STEP PROCESS ================= */
+
+/* ================= PROCESS ================= */
+.process{
+  padding:90px 20px;
+}
+
+.process-container{
+  max-width:1200px;
+  margin:auto;
+}
+
+.process h2{
+  text-align:center;
+  font-size:34px;
+}
+
+.process-subtitle{
+  text-align:center;
+  color:#555;
+  margin:10px 0 50px;
+}
+
+/* LAYOUT */
+.process-wrapper{
+  display:flex;
+  gap:40px;
+  position:relative;
+}
+
+/* LEFT TABS */
+.process-tabs{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.process-tab{
+  background:#ffffff;
+  border:1px solid #dbe2ea;
+  padding:18px 22px;
+  border-radius:14px;
+  font-size:15px;
+  font-weight:500;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  transition:.3s;
+}
+
+.process-tab span{
+  font-weight:700;
+  color:#2563eb;
+}
+
+.process-tab.active,
+.process-tab:hover{
+  background:#1648b4;
+  color:#fff;
+}
+
+.process-tab.active span,
+.process-tab:hover span{
+  color:#fff;
+}
+
+
+
+/* RIGHT CONTENT */
+.process-content{
+  flex:2;
+  background:#a8c3f5;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,.06);
+}
+
+.process-step{
+  display:none;
+}
+
+.process-step.active{
+  display:block;
+}
+
+.process-step h3{
+  font-size:22px;
+  margin-bottom:14px;
+}
+
+.process-step p{
+  font-size:15px;
+  color:#444;
+  margin-bottom:18px;
+  line-height:1.6;
+}
+
+.process-step ul{
+  list-style:none;
+}
+
+.process-step ul li{
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+
+
+/* ================= HOW TO REACH ================= */
+
+.reach-us {
+  background: #deecfd;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.reach-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.reach-us h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.reach-subtitle {
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* ================= MODAL ================= */
+
+.reach-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.reach-modal-content {
+  background: #fff;
+  padding: 35px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  position: relative;
+  animation: popUp 0.3s ease;
+}
+
+@keyframes popUp {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.reach-modal-content h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* FORM */
+.reach-form input,
+.reach-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #dbe2ea;
+  font-size: 14px;
+}
+
+.reach-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+
+  .hero-points,
+  .hero-buttons,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* vertical scroll*/
+.destinations {
+  background: #f4f9ff;
+  padding: 90px 20px;
+}
+
+.destinations h2 {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.destinations-subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 40px;
+  font-size: 15px;
+}
+
+/* VERTICAL SCROLL CONTAINER */
+.destination-scroll {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+
+  max-height: 380px;         
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* scrollbar */
+.destination-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.destination-scroll::-webkit-scrollbar-thumb {
+  background: #07218a;
+  border-radius: 10px;
+}
+
+/* CARD */
+.destination-card {
+  background: #cfd9ff;
+  border-radius: 24px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+}
+
+.destination-card img {
+  width: 64px;
+  margin-bottom: 18px;
+}
+
+.destination-card h4 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.destination-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.destination-card .dest-btn{
+  margin-top: 18px;
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 12px;
+  border: 1px solid #2563eb;
+  background: #ffffff;
+  color: #2563eb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.destination-card .dest-btn:hover{
+  background: #2563eb;
+  color: #ffffff;
+}
+/* center line */
+.center{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:0;
+    height:160px;
+    border-left:6px dashed rgba(255,255,255,.2);
+}
+
+
+/* animation */
+@keyframes fly{
+    0%{
+        transform:translateY(0) rotate(90deg);
+        opacity:0.4;
+    }
+    50%{
+        transform:translateY(80px) rotate(90deg);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(160px) rotate(90deg);
+        opacity:0;
+    }
+}
+
+
+
+
+/* PROCESS CTA */
+.process-cta {
+  background: linear-gradient(135deg, #2563eb, #1648b4);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.process-cta h3 {
+  color: #ffffff;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.process-cta p {
+  color: #e5edff;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.process-cta .cta-btn {
+  background: #ffffff;
+  color: #2563eb;
+  border: none;
+  padding: 14px 34px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.process-cta .cta-btn:hover {
+  background: #e5edff;
+  transform: translateY(-2px);
+}
+
+
+
+
+/* ================= FAQ SECTION ================= */
+.faq {
+  background: #c1caf5;
+  padding: 90px 20px;
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.faq-subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 50px;
+  font-size: 15px;
+}
+
+.faq-container {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* FAQ ITEM */
+.faq-item {
+  background: #f4f9ff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+/* QUESTION */
+.faq-question {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 20px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ICON */
+.faq-question span {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2563eb;
+  transition: transform 0.3s ease;
+}
+
+/* ANSWER */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  padding: 0 24px;
+}
+
+.faq-answer p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+  padding-bottom: 20px;
+}
+
+/* ACTIVE STATE */
+.faq-item.active .faq-answer {
+  max-height: 300px;
+}
+
+.faq-item.active .faq-question span {
+  transform: rotate(45deg);
+}
+
+/* =========================================
+   GLOBAL MOBILE RESPONSIVE (≤ 900px)
+========================================= */
+@media (max-width: 900px) {
+
+  /* -------- HERO -------- */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    padding: 70px 16px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero h2 {
+    font-size: 17px;
+  }
+
+  .hero-points,
+  .hero-buttons,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 320px;
+  }
+
+  /* -------- CONTACT / COURSES -------- */
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* -------- WHY SECTION -------- */
+  .why-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .why-left h2 {
+    font-size: 30px;
+  }
+
+  .why-intro {
+    margin: 0 auto 30px;
+  }
+
+  /* -------- PROCESS -------- */
+  .process-wrapper {
+    flex-direction: column;
+  }
+
+  .process-tabs {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 12px;
+  }
+
+  .process-tab {
+    min-width: 240px;
+    white-space: nowrap;
+  }
+
+  .process-plane {
+    display: none;
+  }
+
+  .process-content {
+    padding: 30px;
+  }
+
+  /* -------- DESTINATIONS -------- */
+  .destination-scroll {
+    grid-template-columns: repeat(2, 1fr);
+    max-height: 420px;
+  }
+
+  /* -------- FAQ -------- */
+  .faq h2 {
+    font-size: 30px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE (≤ 500px)
+========================================= */
+@media (max-width: 500px) {
+
+  /* -------- HERO -------- */
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero h2 {
+    font-size: 15px;
+  }
+
+  .hero-image {
+    width: 260px;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  /* -------- PROCESS -------- */
+  .process h2 {
+    font-size: 28px;
+  }
+
+  .process-content {
+    padding: 24px;
+  }
+
+  .process-step h3 {
+    font-size: 20px;
+  }
+
+  /* -------- DESTINATIONS -------- */
+  .destination-scroll {
+    grid-template-columns: 1fr;
+    max-height: 460px;
+  }
+
+  /* -------- FAQ -------- */
+  .faq-question {
+    font-size: 14px;
+    padding: 16px;
+  }
+
+  .faq-answer p {
+    font-size: 13px;
+  }
+
+  /* -------- MODAL -------- */
+  .reach-modal-content {
+    padding: 26px;
+  }
+}
